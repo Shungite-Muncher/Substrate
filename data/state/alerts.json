@@ -9,7 +9,7 @@
   "C3M0065090D": "Buy ahead / lock pricing",
   "ESP32-S3-WROOM-1-N8R8": "Lock pricing (no need to buy ahead)",
   "IPB017N10N5ATMA1": "Buy ahead / lock pricing",
-  "IRF540NPBF": "Buy ahead / lock pricing",
+  "IRF540NPBF": "Lock pricing (no need to buy ahead)",
   "IS25LP128-JBLE": "Buy ahead / lock pricing",
   "LCMXO2-1200HC-4TG100C": "Buy ahead / lock pricing",
   "LM2596S-5.0/NOPB": "Buy ahead / lock pricing",
@@ -77,6 +77,11 @@
   "STM32F407VGT6|PBO delayed|2026-12-02",
   "TPS62130RGTR|PBO delayed|2026-12-02",
   "ESP32-S3-WROOM-1-N8R8|tariff added|2026-12-06",
-  "LM2596S-5.0/NOPB|PBO delayed|2026-12-06"
+  "LM2596S-5.0/NOPB|PBO delayed|2026-12-06",
+  "BSS138|PBO delayed|2026-12-10",
+  "IRF540NPBF|lead time easing|2026-12-10",
+  "IRF540NPBF|PBO delayed|2026-12-10",
+  "LM2596S-5.0/NOPB|backorder easing|2026-12-10",
+  "SN65HVD230DR|back in stock|2026-12-10"
  ]
 }
