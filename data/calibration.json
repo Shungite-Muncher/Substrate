@@ -1,11 +1,11 @@
 {
   "price_weight_factors": {
-    "utilization_level": 0.4,
+    "utilization_level": 0.39,
     "sales_growth": 1.5,
     "ppi_momentum": 1.35
   },
   "correlations": {
-    "utilization_level": -0.052,
+    "utilization_level": -0.053,
     "sales_growth": 0.548,
     "ppi_momentum": 0.423
   },
