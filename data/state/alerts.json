@@ -3,11 +3,11 @@
   "10M08SAE144C8G": "Buy ahead / lock pricing",
   "AD8605ARTZ-REEL7": "Buy ahead / lock pricing",
   "ADS1115IDGSR": "Buy ahead / lock pricing",
-  "ATMEGA328P-AU": "Lock pricing (no need to buy ahead)",
+  "ATMEGA328P-AU": "Buy ahead / lock pricing",
   "ATSAMD21G18A-AU": "Lock pricing (no need to buy ahead)",
   "BSS138": "Buy ahead / lock pricing",
   "C3M0065090D": "Buy ahead / lock pricing",
-  "ESP32-S3-WROOM-1-N8R8": "Lock pricing (no need to buy ahead)",
+  "ESP32-S3-WROOM-1-N8R8": "Buy ahead / lock pricing",
   "IPB017N10N5ATMA1": "Lock pricing (no need to buy ahead)",
   "IRF540NPBF": "Lock pricing (no need to buy ahead)",
   "IS25LP128-JBLE": "Buy ahead / lock pricing",
@@ -88,6 +88,12 @@
   "10M08SAE144C8G|PBO delayed|2026-12-14",
   "BSS138|PBO delayed|2026-12-14",
   "IPB017N10N5ATMA1|lead time easing|2026-12-14",
-  "LCMXO2-1200HC-4TG100C|PBO delayed|2026-12-14"
+  "LCMXO2-1200HC-4TG100C|PBO delayed|2026-12-14",
+  "ATMEGA328P-AU|lead time lengthening|2026-12-18",
+  "ATSAMD21G18A-AU|lead time easing|2026-12-18",
+  "IPB017N10N5ATMA1|back in stock|2026-12-18",
+  "SN65HVD230DR|back in stock|2026-12-18",
+  "SN65HVD230DR|PBO delayed|2026-12-18",
+  "TPS62130RGTR|PBO delayed|2026-12-18"
  ]
 }
